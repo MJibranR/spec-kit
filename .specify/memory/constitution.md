@@ -1,55 +1,73 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+---
+Sync Impact Report
+---
+- **Version Change**: None → 1.0.0
+- **New Principles**:
+  - Principle 1: Clarity and Simplicity
+  - Principle 2: Completeness and Accuracy
+  - Principle 3: Consistency
+  - Principle 4: Maintainability
+- **Templates Requiring Review**:
+  - [ ] `.specify/templates/plan-template.md`
+  - [ ] `.specify/templates/spec-template.md`
+  - [ ] `.specify/templates/tasks-template.md`
+- **Follow-up TODOs**:
+  - `TODO(RATIFICATION_DATE): Set initial date of adoption.`
+-->
 
-## Core Principles
+# AI-Native Book Project Constitution
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+> **A living document defining the principles and governance of the AI-Native Book project.**
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+- **Version**: `1.0.0`
+- **Ratification Date**: `TODO(RATIFICATION_DATE): Set initial date of adoption.`
+- **Last Amended**: `2025-12-06`
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+---
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+## 1. Governance
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+This constitution is the supreme governing document of the AI-Native Book project. It outlines the core principles that guide our work and the processes for decision-making and amendments. All contributors are expected to adhere to these principles.
 
-### [PRINCIPLE_6_NAME]
+### 1.1. Amendment Process
 
+Amendments to this constitution must be proposed via a pull request. The proposed changes must be reviewed and approved by a majority of the project maintainers. The rationale for any change must be clearly documented in the pull request.
 
-[PRINCIPLE__DESCRIPTION]
+### 1.2. Versioning Policy
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+This constitution follows Semantic Versioning 2.0.0. Major version changes (X.y.z) are for backward-incompatible modifications, Minor versions (x.Y.z) for adding new principles or sections, and Patch versions (x.y.Z) for clarifications and typo fixes.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### 1.3. Compliance and Enforcement
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+Adherence to these principles is mandatory for all contributions. Code reviews and automated checks will be used to enforce compliance. Deviations must be justified and explicitly approved.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+---
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+## 2. Core Principles
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This section outlines the fundamental, non-negotiable principles that guide all development, architectural decisions, and contributions to AI-Native Book.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+### Principle 1: Clarity and Simplicity
+
+All documentation must be written in clear, simple language, avoiding jargon where possible. The primary goal is to be easily understandable by the target audience, which includes developers and users with varying levels of expertise.
+
+**Rationale**: Complex topics should be broken down into digestible parts. Simplicity in language and structure enhances comprehension and reduces ambiguity, making the documentation more effective and accessible.
+
+### Principle 2: Completeness and Accuracy
+
+The documentation must be comprehensive, covering all features and functionalities of the project. It must be kept accurate and up-to-date with the latest changes in the codebase.
+
+**Rationale**: Incomplete or outdated documentation can mislead users and hinder adoption. A commitment to accuracy ensures that the documentation is a reliable source of truth for the project.
+
+### Principle 3: Consistency
+
+A consistent style, tone, and structure must be maintained across all documentation. This includes formatting, terminology, and the overall organization of content.
+
+**Rationale**: Consistency provides a predictable and coherent user experience. It reinforces the project's identity and makes it easier for readers to navigate and find information.
+
+### Principle 4: Maintainability
+
+The documentation should be structured and written in a way that makes it easy to update and maintain over time. This includes using modular content, following a clear file structure, and automating checks where possible.
+
+**Rationale**: A maintainable documentation repository reduces the effort required to keep content current and accurate. It encourages contributions and ensures the long-term health of the project's knowledge base.
